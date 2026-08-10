@@ -1,235 +1,305 @@
-# 👩🏻‍💻 Oiii, eu sou a Tatá Faucz!
+<div align="center">
 
-### Desenvolvedora em formação • Tecnologia & Acessibilidade • Software & Educação
+# ✦ Hiii, I'm Tatá! 🍓
 
-> Construo experiências digitais que unem **tecnologia, criatividade e impacto social**. ♿💻🍓
+### `creative developer in training` · `accessibility enthusiast` · `tech girl`
 
-Sou estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas (TADS) na UDESC CCT** e gosto de transformar problemas reais em soluções digitais.
+💜 Building things with code, curiosity & purpose.
 
-Atualmente, meus principais interesses estão em **desenvolvimento de software, acessibilidade digital, tecnologia assistiva, educação e pesquisa**.
+<br>
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-tataFaucz-181717?style=for-the-badge\&logo=github)](https://github.com/tataFaucz)
+[![Instagram](https://img.shields.io/badge/Instagram-@tata.natech-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/tata.natech)
 
-## 🚀 Sobre mim
-
-* 🎓 Estudante de **TADS — UDESC CCT**
-* ♿ Integrante do projeto de extensão **Assistiva**, voltado à acessibilidade e inclusão
-* 💻 Experiência acadêmica e prática com desenvolvimento **Web, Java e Python**
-* 🧩 Interesse em **arquitetura de software, aplicações web e experiências interativas**
-* 📚 Interesse crescente em **pesquisa e tecnologia assistiva**
-* 🎮 Gosto de explorar **gamificação e tecnologias educacionais**
-* 🎨 Também me interesso por **design, comunicação digital e experiência do usuário**
-
-Meu objetivo é desenvolver software que não seja apenas funcional, mas que também considere **as pessoas que irão utilizá-lo**.
+</div>
 
 ---
 
-# ⭐ Projetos em destaque
+## 🪻 About Me
 
-## 🛒 ClickVendas — Sistema PDV
+I'm **Tatá Faucz**, a Technology in Systems Analysis and Development student at **UDESC CCT**, interested in creating digital experiences that combine **software, accessibility and creativity**.
 
-Sistema de **Ponto de Venda** desenvolvido com arquitetura separando frontend e backend.
+I enjoy turning ideas into functional products — from web applications and management systems to educational games and accessibility-focused projects.
 
-O projeto implementa autenticação, autorização, gerenciamento de produtos, estoque, clientes, vendas, pagamentos e relatórios.
+I'm especially interested in:
 
-**Principais tecnologias:**
+* 💻 Software & Web Development
+* ♿ Digital Accessibility & Assistive Technology
+* 📚 Education & Educational Technology
+* 🎮 Gamification & Interactive Experiences
+* 🧠 Research & Technology
+* 🎨 Design, UX & Digital Communication
 
-`React` `Node.js` `Express` `SQLite` `JWT` `Zustand` `Axios` `Vite`
-
-**Destaques técnicos:**
-
-* 🔐 Autenticação com JWT
-* 👥 Controle de acesso por perfil
-* 🛍️ Fluxo completo de vendas
-* 📦 Gerenciamento de estoque
-* 👤 CRUD de usuários, clientes e produtos
-* 📊 Dashboard e relatórios
-* 🔌 API REST
-* 🧱 Separação entre frontend e backend
-* 🗄️ Persistência de dados
-
-🔗 **[Ver projeto no GitHub](https://github.com/tataFaucz/ClickVendas)**
-
-🌐 **[Acessar aplicação](https://click-vendas.vercel.app/)**
+> `code should solve problems — but it can also make people's lives better.`
 
 ---
 
-## 🌐 Projeto Rede Social
+# ✦ My Tech Stack
 
-Aplicação de rede social desenvolvida em **Java**, com interface gráfica e persistência de dados em PostgreSQL.
+### 💻 Languages
 
-O projeto utiliza uma arquitetura modular com separação entre **dados, regras de negócio, acesso ao banco e interface**, aplicando o padrão **DAO (Data Access Object)**.
+<p align="left">
 
-**Principais tecnologias:**
+<img src="https://img.shields.io/badge/Java-1f1b29?style=for-the-badge&logo=openjdk&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Python-1f1b29?style=for-the-badge&logo=python&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/JavaScript-1f1b29?style=for-the-badge&logo=javascript&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/TypeScript-1f1b29?style=for-the-badge&logo=typescript&logoColor=bb86fc"/>
 
-`Java` `Java Swing` `PostgreSQL` `JDBC` `DAO`
+</p>
 
-**Funcionalidades:**
+### 🌐 Web Development
 
-* 👤 Cadastro e autenticação de usuários
-* 📝 Criação, edição e exclusão de publicações
-* 💬 Comentários
-* 🖼️ Upload e exibição de imagens
-* 👥 Listagem de usuários e publicações
-* 🗄️ Persistência em PostgreSQL
-* 🧱 Arquitetura modular
-* 🔄 Separação de responsabilidades
+<p align="left">
 
-🔗 **[Ver projeto no GitHub](https://github.com/tataFaucz/Projeto-Rede-Social)**
+<img src="https://img.shields.io/badge/HTML5-1f1b29?style=for-the-badge&logo=html5&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/CSS3-1f1b29?style=for-the-badge&logo=css3&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/React-1f1b29?style=for-the-badge&logo=react&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Node.js-1f1b29?style=for-the-badge&logo=node.js&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Express-1f1b29?style=for-the-badge&logo=express&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Vite-1f1b29?style=for-the-badge&logo=vite&logoColor=bb86fc"/>
 
----
+</p>
 
-## 📱 Mídia Kit — Luana Cristina
+### 🗄️ Databases & Tools
 
-Landing page profissional desenvolvida para apresentar o mídia kit de uma criadora de conteúdo, reunindo informações profissionais, métricas, canais de contato e oportunidades de parceria.
+<p align="left">
 
-O projeto foi desenvolvido pensando em **responsividade, performance, experiência de navegação e publicação em produção**.
-
-**Principais tecnologias:**
-
-`TypeScript` `Vite` `HTML5` `CSS3` `JavaScript` `Firebase` `Vercel`
-
-**Destaques:**
-
-* 📱 Interface responsiva
-* ⚡ Build otimizado
-* 💼 Apresentação profissional
-* 📊 Exibição de métricas
-* 🔗 Integração com redes sociais
-* 📞 Área de contato
-* ☁️ Deploy em produção
-* 🧹 Configuração de linting e TypeScript
-
-🔗 **[Ver código no GitHub](https://github.com/tataFaucz/tia-luh-real)**
-
-🌐 **[Acessar aplicação](https://tia-luh-real-eight.vercel.app/)**
-
----
-
-# ♿ Tecnologia & Acessibilidade
-
-Uma das áreas que mais me interessa é a interseção entre **software, acessibilidade e inclusão**.
-
-Por meio do projeto **Assistiva**, participo do desenvolvimento de soluções voltadas à comunidade e tenho explorado como a tecnologia pode reduzir barreiras de acesso à informação e à educação.
-
-### Projetos relacionados
-
-### ✋ DuoLibras
-
-Jogo educativo gamificado desenvolvido para auxiliar no aprendizado de **Libras**, utilizando desafios progressivos, tutoriais visuais e feedbacks sonoros e visuais.
-
-`HTML5` `CSS3` `JavaScript`
-
-🔗 **[GitHub](https://github.com/tataFaucz/duolibras)**
-🎮 **[Jogar DuoLibras](https://tatafaucz.github.io/duolibras/)**
-
----
-
-# 🧠 O que estou estudando
-
-```text
-Desenvolvimento Web
-├── HTML
-├── CSS
-├── JavaScript
-├── TypeScript
-├── React
-└── Node.js
-
-Programação
-├── Java
-├── Python
-└── JavaScript
-
-Banco de Dados
-├── MySQL
-├── PostgreSQL
-└── SQLite
-
-Fundamentos
-├── Estruturas de Dados
-├── Programação Orientada a Objetos
-├── Arquitetura de Software
-└── Sistemas Operacionais
-
-Interesses
-├── Acessibilidade Digital
-├── Tecnologia Assistiva
-├── Educação
-├── Gamificação
-└── Pesquisa
-```
-
----
-
-# 🛠️ Tecnologias
-
-### Linguagens
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-
-### Web
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
-
-### Banco de Dados
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite\&logoColor=white)
-
-### Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-
----
-
-
-# 🌱 Atualmente
-
-```text
-🎓 TADS @ UDESC CCT
-        ↓
-💻 Desenvolvimento de Software
-        ↓
-♿ Acessibilidade & Tecnologia Assistiva
-        ↓
-📚 Pesquisa & Educação
-        ↓
-🚀 Construindo soluções com impacto
-```
-
----
-
-# 💬 Vamos conversar?
-
-Estou sempre aberta para conversar sobre **tecnologia, desenvolvimento de software, acessibilidade, educação, pesquisa e projetos colaborativos**.
-
-<p align="center">
-
-<a href="https://github.com/tataFaucz">
-  <img src="https://img.shields.io/badge/GitHub-tataFaucz-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.instagram.com/tata.natech/">
-  <img src="https://img.shields.io/badge/Instagram-@tata.natech-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/MySQL-1f1b29?style=for-the-badge&logo=mysql&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1f1b29?style=for-the-badge&logo=postgresql&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/SQLite-1f1b29?style=for-the-badge&logo=sqlite&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Git-1f1b29?style=for-the-badge&logo=git&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/GitHub-1f1b29?style=for-the-badge&logo=github&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Firebase-1f1b29?style=for-the-badge&logo=firebase&logoColor=bb86fc"/>
+<img src="https://img.shields.io/badge/Vercel-1f1b29?style=for-the-badge&logo=vercel&logoColor=bb86fc"/>
 
 </p>
 
 ---
 
-<p align="center">
+# ✦ My Journey
+
+```text
+2026
+ │
+ ├── 🎓 TADS @ UDESC CCT
+ │
+ ├── ♿ Assistiva
+ │      Accessibility & Assistive Technology
+ │
+ ├── 💻 Software Development
+ │      Web · Java · Python · Databases
+ │
+ ├── 📚 Academic Research
+ │      Accessibility · HCI · Education
+ │
+ └── 🚀 Building real-world projects
+```
+
+### 🎓 Technology in Systems Analysis and Development
+
+**UDESC — Centro de Ciências Tecnológicas**
+
+Currently studying software development, databases, systems architecture, programming and operating systems.
+
+### ♿ Assistiva Extension Project
+
+Working with a university extension project focused on **accessibility, inclusion and assistive technology**.
+
+This experience strongly influences the way I think about technology: not only as something that works, but as something that should be **usable and meaningful for different people**.
+
+---
+
+# ✦ Featured Projects
+
+## 🛒 ClickVendas
+
+### `Full-stack Point of Sale System`
+
+A complete management system designed around real-world business workflows.
+
+**Stack**
+
+`React` `Node.js` `Express` `SQLite` `JWT` `Zustand` `Axios` `Vite`
+
+**Highlights**
+
+* 🔐 JWT authentication
+* 👥 Role-based authorization
+* 📦 Inventory management
+* 🛍️ Sales management
+* 👤 Customer & user management
+* 📊 Dashboard and reports
+* 🔌 REST API
+* 🧱 Frontend / backend separation
+
+→ [View repository](https://github.com/tataFaucz/ClickVendas)
+
+---
+
+## 🌐 Projeto Rede Social
+
+### `Java Desktop Application`
+
+A social network prototype developed with Java and PostgreSQL.
+
+The project explores object-oriented programming, persistence, database communication and separation of responsibilities.
+
+**Stack**
+
+`Java` `Java Swing` `PostgreSQL` `JDBC` `DAO`
+
+**Highlights**
+
+* 👤 User registration & authentication
+* 📝 Publications
+* 💬 Comments
+* 🖼️ Image handling
+* 🗄️ PostgreSQL persistence
+* 🧱 DAO architecture
+* 🔄 Separation of responsibilities
+
+→ [View repository](https://github.com/tataFaucz/Projeto-Rede-Social)
+
+---
+
+## 💜 Mídia Kit — Luana Cristina
+
+### `Real-world Web Project`
+
+A responsive landing page developed as a professional digital media kit.
+
+The project was designed, developed and deployed with focus on **visual presentation, responsiveness and user experience**.
+
+**Stack**
+
+`TypeScript` `Vite` `HTML` `CSS` `JavaScript` `Firebase` `Vercel`
+
+**Highlights**
+
+* 📱 Responsive interface
+* ⚡ Optimized build
+* 💼 Professional presentation
+* 📊 Social media metrics
+* 🔗 Social media integration
+* ☁️ Production deployment
+
+→ [View repository](https://github.com/tataFaucz/tia-luh-real)
+
+→ [Visit the website](https://tia-luh-real-eight.vercel.app/)
+
+---
+
+# ♿ Accessibility Projects
+
+## ✋ DuoLibras
+
+An educational gamified experience created to support **Libras learning and inclusive education**.
+
+The project combines programming, educational design and accessibility with interactive challenges and feedback.
+
+**Stack**
+
+`HTML5` `CSS3` `JavaScript`
+
+**Highlights**
+
+* 🎮 Gamified learning experience
+* 🤟 Focus on Libras education
+* 📚 Educational purpose
+* ♿ Accessibility and inclusion
+* 🧩 Interactive challenges
+* 🔊 Visual and audio feedback
+
+→ [GitHub repository](https://github.com/tataFaucz/duolibras)
+
+→ [Play DuoLibras](https://tatafaucz.github.io/duolibras/)
+
+---
+
+# ✦ Other Projects
+
+## 📱 GirlDeck
+
+### `Android Cyberdeck · Linux · Termux`
+
+An experimental project that transforms an Android smartphone into a portable cyberdeck using **Termux and Linux-based tools**.
+
+The project explores the intersection between software, hardware, customization and open-source technologies.
+
+**Stack**
+
+`Android` `Termux` `Linux` `Zsh` `Git`
+
+→ [View repository](https://github.com/tataFaucz/girlDeck)
+
+---
+
+# ✦ What I'm Exploring
+
+```text
+┌───────────────────────────────────────────┐
+│                                           │
+│  💻 Software Development                  │
+│                                           │
+│  ♿ Accessibility & Assistive Tech        │
+│                                           │
+│  📚 Educational Technology                │
+│                                           │
+│  🧠 Human-Computer Interaction            │
+│                                           │
+│  🎮 Gamification                          │
+│                                           │
+│  🔬 Academic Research                     │
+│                                           │
+│  🎨 UX / Digital Experiences              │
+│                                           │
+└───────────────────────────────────────────┘
+```
+
+---
+
+# ✦ Currently
+
+```text
+🎓 studying TADS
+        ↓
+💻 building software
+        ↓
+♿ researching accessibility
+        ↓
+📚 learning & sharing
+        ↓
+🚀 creating things that matter
+```
+
+---
+
+# ✦ Let's Connect
+
+I'm always open to talking about **technology, software development, accessibility, education, research and collaborative projects**.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-tataFaucz-1f1b29?style=for-the-badge\&logo=github\&logoColor=bb86fc)](https://github.com/tataFaucz)
+
+[![Instagram](https://img.shields.io/badge/Instagram-@tata.natech-1f1b29?style=for-the-badge\&logo=instagram\&logoColor=bb86fc)](https://instagram.com/tata.natech)
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌙 Thanks for visiting my little corner of GitHub!
+
+**If you found something interesting here, let's connect. 💜**
+
+<br>
+
+`made with code, curiosity & a little bit of chaos ✦`
+
+</div>
+
 
 ✨ <b>Code with purpose. Build with empathy.</b> ✨
 
