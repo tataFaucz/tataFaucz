@@ -9,7 +9,7 @@
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-tataFaucz-181717?style=for-the-badge\&logo=github)](https://github.com/tataFaucz)
-[![Instagram](https://img.shields.io/badge/Instagram-@tata.natech-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/tata.natech)
+[![Instagram](https://img.shields.io/badge/Instagram-@tatafaucz-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://instagram.com/tata.natech)
 
 </div>
 
