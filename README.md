@@ -282,7 +282,7 @@ I'm always open to talking about **technology, software development, accessibili
 
 [![GitHub](https://img.shields.io/badge/GitHub-tataFaucz-1f1b29?style=for-the-badge\&logo=github\&logoColor=bb86fc)](https://github.com/tataFaucz)
 
-[![Instagram](https://img.shields.io/badge/Instagram-@tata.natech-1f1b29?style=for-the-badge\&logo=instagram\&logoColor=bb86fc)](https://instagram.com/tata.natech)
+[![Instagram](https://img.shields.io/badge/Instagram-@tatafaucz-1f1b29?style=for-the-badge\&logo=instagram\&logoColor=bb86fc)](https://instagram.com/tatafaucz)
 
 </div>
 
